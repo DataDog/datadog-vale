@@ -1,0 +1,33 @@
+fixtures/replacements.md:66:8:Datadog.words_case_insensitive:Use 'act on' or 'take action on' instead of 'action on'.
+fixtures/replacements.md:292:7:Datadog.words_case_insensitive:Use 'autoscaling' instead of 'Auto Scaling'.
+fixtures/replacements.md:318:14:Datadog.words_case_insensitive:Use 'autoscaling' instead of 'Auto Scaling'.
+fixtures/replacements.md:370:10:Datadog.words_case_insensitive:Use '' instead of 'Simple'.
+fixtures/replacements.md:372:10:Datadog.words_case_insensitive:Use '' instead of 'Simple'.
+fixtures/replacements.md:376:10:Datadog.words_case_insensitive:Use '' instead of 'Simple'.
+fixtures/replacements.md:378:10:Datadog.words_case_insensitive:Use '' instead of 'Simple'.
+fixtures/replacements.md:380:10:Datadog.words_case_insensitive:Use '' instead of 'Simple'.
+fixtures/should_flag.md:3:4:Datadog.headings:'Data Collected' should use sentence-style capitalization.
+fixtures/should_flag.md:5:4:Datadog.headings:'Set Up SAML' should use sentence-style capitalization.
+fixtures/should_flag.md:7:10:Datadog.words_case_insensitive:Use 'heatmap' instead of 'heat map'.
+fixtures/should_flag.md:9:16:Datadog.words_case_sensitive:Use 'I/O' instead of 'IO'.
+fixtures/should_flag.md:11:10:Datadog.words_case_insensitive:Use 'Datadog' or 'Datadog site' instead of 'Datadog application'.
+fixtures/should_flag.md:13:13:Datadog.words_case_sensitive:Use 'Datadog Agent' instead of 'Datadog agent'.
+fixtures/should_flag.md:15:13:Datadog.words_case_sensitive:Use 'Datadog' instead of 'DataDog'.
+fixtures/should_flag.md:17:1:Datadog.words_case_sensitive:Use 'After' instead of 'Once'.
+fixtures/should_flag.md:19:1:Datadog.words_case_sensitive:Use 'After' instead of 'Once'.
+fixtures/should_flag.md:21:18:Datadog.words_case_insensitive:Use '%' instead of '50 percent'.
+fixtures/should_flag.md:23:14:Datadog.words_case_insensitive:Use 'helps ensure' or 'helps' instead of 'ensures'.
+fixtures/should_flag.md:25:1:Datadog.words_case_insensitive:Use 'make sure', 'verify', or 'help ensure' instead of 'Ensure'.
+fixtures/should_flag.md:27:1:Datadog.words_case_insensitive:Use 'consider' instead of 'Bear in mind'.
+fixtures/should_flag.md:29:1:Datadog.words_case_insensitive:Use 'consider' instead of 'Keep in mind'.
+fixtures/should_flag.md:31:1:Datadog.words_case_insensitive:Use 'click' instead of 'Click on'.
+fixtures/should_flag.md:33:1:Datadog.words_case_insensitive:Use 'press', 'click', or 'select' instead of 'Hit'.
+fixtures/should_flag.md:35:19:Datadog.words_case_sensitive:Use 'Preview' instead of 'Public Preview'.
+fixtures/should_flag.md:37:16:Datadog.tense:Avoid temporal words like 'coming soon'.
+fixtures/should_flag.md:39:19:Datadog.tense:Avoid temporal words like 'in a future release'.
+fixtures/should_flag.md:41:9:Datadog.words_case_sensitive:Use 'Node.js' instead of 'nodejs'.
+fixtures/should_flag.md:43:18:Datadog.words_case_sensitive:Use 'Unix' instead of 'UNIX'.
+fixtures/should_flag.md:45:15:Datadog.abbreviations:Use abbreviations for common industry terms: 'DNS' instead of 'Domain Name System'.
+fixtures/should_flag.md:47:14:Datadog.americanspelling:In general, use American spelling instead of 'realise'.
+fixtures/should_flag.md:49:1:Datadog.boldintro:Follow a bold lead-in with a colon outside the bold text, as in '**Lead-in**: text', instead of '**Lead-in.**'.
+fixtures/should_flag.md:51:3:Datadog.boldintro:Follow a bold lead-in with a colon outside the bold text, as in '**Lead-in**: text', instead of '**List lead-in.**'.

@@ -56,6 +56,30 @@ Example of linting with GitHub Actions:<br>
 Example of local linting with VS Code:<br>
 ![VS Code linting][9]
 
+## Testing
+
+The `tests` folder has regression tests for the rules. On each pull request, the [Rule tests workflow][14] runs Vale 3.9.1 on the files in `tests/fixtures` and compares the output with `tests/expected.txt`. The check fails if a rule change adds, removes, or changes an alert.
+
+- `should_flag.md`: Text that the rules must flag.
+- `should_not_flag.md`: Text that the rules must not flag.
+- `replacements.md`: Each replacement that `words_case_sensitive.yml`, `words_case_insensitive.yml`, `abbreviations.yml`, and `aws.yml` suggest. An alert in this file means that one rule flags another rule's suggestion.
+
+To run the tests locally, install Vale 3.9.1 with `pip install vale==3.9.1`, then run this command from the `tests` folder:
+
+```shell
+vale --output=line --no-exit fixtures | LC_ALL=C sort -t: -k1,1 -k2,2n -k3,3n | diff -u expected.txt -
+```
+
+To update the tests after you change a rule:
+
+1. If you changed a swap in one of the files that `replacements.md` covers, regenerate it with `python3 generate_replacements.py`. The script needs [PyYAML][15].
+1. Add a line to `should_flag.md` or `should_not_flag.md` for the case your change fixes.
+1. Regenerate the expected output:
+   ```shell
+   vale --output=line --no-exit fixtures | LC_ALL=C sort -t: -k1,1 -k2,2n -k3,3n > expected.txt
+   ```
+1. Review the diff of `expected.txt` before you commit it. Each changed line is an alert that your change adds or removes.
+
 ## License
 
 Code—including sample code—in this repository is licensed under the [Apache 2.0 license][11].
@@ -72,3 +96,5 @@ Code—including sample code—in this repository is licensed under the [Apache 
 [10]: https://github.com/DataDog/documentation/blob/master/CONTRIBUTING.md
 [11]: https://github.com/DataDog/datadog-vale/blob/main/LICENSE
 [13]: https://github.com/DataDog/documentation
+[14]: /.github/workflows/test.yml
+[15]: https://pypi.org/project/PyYAML/
