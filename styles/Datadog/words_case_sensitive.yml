@@ -10,8 +10,6 @@ swap:
   # bad: good
   Availability Zone: availability zone
   Availability Zones: availability zones
-  boolean: Boolean
-  booleans: Booleans
   Browser Test: browser test
   Distributed Tracing: distributed tracing
   e-?book: eBook
@@ -28,8 +26,11 @@ swap:
   Mean Time [Tt]o Resolve: mean time to resolve
   Mean Time [Tt]o Resolution: mean time to resolution
   Multistep API Test: multistep API test
-  Once: After
+  'Once(?! (?:a|an|per|every|more|again|or)\b)': After
+  once you: after you
+  once the: after the
   Performance Schema: performance schema
+  '[Pp]ublic [Pp]review': Preview
   Security Signal: security signal
   Shared Responsibility Model: shared responsibility model
   Sys Schema: sys schema
@@ -37,8 +38,7 @@ swap:
   'Y-axis': y-axis
 
   # proper nouns
-  App Analytics: Tracing without Limits™
-  '[Dd]ata[Dd]og': Datadog
+  '(?:datadog|DataDog|dataDog)': Datadog
   Datadog agent: Datadog Agent
   '[Dd]ev ?[Oo]ps': DevOps|DevSecOps
   '[Dd]og[Ss]tats[Dd]': DogStatsD
@@ -52,7 +52,7 @@ swap:
   'Network Performance Monitoring': Cloud Network Monitoring
   'NPM': CNM
   nginx|Nginx: NGINX
-  '[Nn]ode.?[Jj][Ss]|Node': Node.js
+  '[Nn]ode.?[Jj][Ss]': Node.js
   '[Oo]ps[Gg]enie': Opsgenie
   '[Pp]ager ?[Dd]uty': PagerDuty
   prometheus: Prometheus
@@ -60,5 +60,5 @@ swap:
   '[Ss]tats[Dd]': StatsD
   Synthetics: Synthetic Monitoring
   Trace Search and Analytics: Tracing without Limits™
-  (?:unix|Unix): UNIX
+  (?:unix|UNIX): Unix
   '\\*NIX': Unix-like

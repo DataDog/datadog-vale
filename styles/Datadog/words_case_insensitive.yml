@@ -22,6 +22,7 @@ swap:
   bear in mind: consider
   'best(?:\s|-)in(?:\s|-)class': leading|top|excellent
   cheat sheet: cheatsheet
+  click on: click
   code base: codebase
   command line interface: command-line interface
   create a new: create a|create an
@@ -51,7 +52,8 @@ swap:
   e-mails: emails
   'end(?:\s|-)point': endpoint
   'end(?:\s|-)points': endpoints
-  ensure(?:s)?: helps|helps ensure
+  ensures: helps ensure|helps
+  '(?<!helps? )ensure': make sure|verify|help ensure
   flame-?graph: flame graph
   flame-?graphs: flame graphs
   figure out: determine
@@ -77,7 +79,7 @@ swap:
   hones in: homes in
   honing in: homing in
   highly: ''
-  hit: click|select
+  'hit(?= (?:the )?(?:Enter|Return|Tab|Esc|Escape|Space|button|key)\b)': press|click|select
   in order to: to
   indices: indexes
   indexation: indexing
@@ -111,14 +113,12 @@ swap:
   on(?:\s|-)board: onboard
   on(?:\s|-)premise: on-premises|on-prem
   on the fly: real-time|in real time
-  once you: after you
-  once the: after the
   open-?source: open source
   over(?:\s|-)provision: overprovision
   over(?:\s|-)provisioned: overprovisioned
   page view: pageview
   page views: pageviews
-  percent: '%'
+  '\d+(?:\.\d+)? percent': '%'
   personal identifiable information: personally identifiable information
   play a hand: influence
   please: ''
