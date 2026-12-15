@@ -19,12 +19,8 @@ swap:
   'e(?:\s|-)?[Cc]ommerce': ecommerce
   Event Stream: event stream
   (?:G|g)olden paths: Golden Paths
-  (?:Heat-?[Mm]ap): heat map
-  (?:Heat-?[Mm]aps): heat maps
-  (?:Host-?[Mm]ap): host map
-  (?:Host-?[Mm]aps): host maps
   Internet: internet
-  '[Ii][-/]?[Oo]': I/O
+  '(?:[Ii]-[Oo]|[Ii]/[Oo]|IO)': I/O
   '[Ii]/?(?:OPS|ops)': IOPS
   Mean Time [Tt]o Acknowledge: mean time to acknowledge
   Mean Time [Tt]o Detect: mean time to detect

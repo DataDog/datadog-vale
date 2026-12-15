@@ -1,7 +1,7 @@
 # This file is used to lint time formatting.
 extends: existence
-message: "Format times as 'HOUR:MINUTE a.m.' or HOUR:MINUTE p.m.' instead of '%s'."
-link: "https://datadoghq.atlassian.net/wiki/spaces/WRIT/pages/2732523547/Style+guide#%s"
+message: "Format times as 'HOUR:MINUTE a.m.' or 'HOUR:MINUTE p.m.' instead of '%s'."
+link: "https://github.com/DataDog/documentation/blob/master/CONTRIBUTING.md"
 level: warning
 nonword: true
 tokens:

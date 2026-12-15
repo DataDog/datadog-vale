@@ -19,7 +19,7 @@ swap:
   'back(?:\s|-)end': backend
   'back(?:\s|-)ends': backends
   baked(?:\s|-)in: ''
-  bear in mind: keep in mind
+  bear in mind: consider
   'best(?:\s|-)in(?:\s|-)class': leading|top|excellent
   cheat sheet: cheatsheet
   code base: codebase
@@ -29,7 +29,7 @@ swap:
   data are: data is
   data-?center: data center
   data-?centers: data centers
-  'Datadog (?:app|application)': Datadog|Datadog site
+  'Datadog (?:app|application)(?! keys?\b)': Datadog|Datadog site
   Datadog product: Datadog|Datadog service
   data(?:\s|-)point: datapoint
   data(?:\s|-)points: datapoints
@@ -79,7 +79,6 @@ swap:
   highly: ''
   hit: click|select
   in order to: to
-  in sync: in-sync
   indices: indexes
   indexation: indexing
   infrastructures: infrastructure
@@ -153,7 +152,6 @@ swap:
   'time(?:\s|-)series': timeseries
   time-?frame: time frame
   time-?frames: time frames
-  time-?series: timeseries
   top-?list: top list
   towards: toward
   tracing libraries: Datadog SDKs|SDKs

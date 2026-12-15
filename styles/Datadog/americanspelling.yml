@@ -54,6 +54,10 @@ exceptions:
   - (?:S|s)urprise
   - (?:T|t)elevise
   - (?:W|w)ise
+  - \w+wise
+  - (?:R|r)aise
+  - (?:B|b)itrise
+  - Boise
 
 # *our* words
   - (?:d|D)etours?
