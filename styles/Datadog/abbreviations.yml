@@ -15,19 +15,19 @@ swap:
   '\bCentral Processing Unit\b(?!\s*\()': CPU
   '\bDistributed Denial of Service\b(?!\s*\()': DDoS
   '\bDevelopment Operations\b(?!\s*\()': DevOps
-  '\bDomain Name System\b(?!\s*\()': DNS
+  '(?<!\(\s*)\bDomain Name System\b(?!\s*[()])': DNS
   '\bFile Transfer Protocol\b(?!\s*\()': FTP
   '\bGraphics Processing Unit\b(?!\s*\()': GPU
-  '\bHypertext Transfer Protocol\b(?!\s*\()': HTTP
+  '\bHypertext Transfer Protocol\b(?!\s*\(|\s+Secure\b)': HTTP
   '\bHypertext Transfer Protocol Secure\b(?!\s*\()': HTTPS
-  '\bInput/Output\b(?!\s*\()': I/O
+  '\bInput/Output\b(?!\s*\(|\s+Operations\b)': I/O
   '\bInput/Output Operations Per Second\b(?!\s*\()': IOPS
   '\bInternet of Things\b(?!\s*\()': IoT
   '\bInternet Protocol\b(?!\s*\()': IP
   '\bJavaScript Object Notation\b(?!\s*\()': JSON
   '\bPortable Document Format\b(?!\s*\()': PDF
   '\bRandom Access Memory\b(?!\s*\()': RAM
-  '\bSecurity Assertion Markup Language\b(?!\s*\()': SAML
+  '(?<!\(\s*)\bSecurity Assertion Markup Language\b(?!\s*[()])': SAML
   '\bSoftware Development Kit\b(?!\s*\()': SDK
   '\bSecurity Information and Event Management\b(?!\s*\()': SIEM
   '\bStructured Query Language\b(?!\s*\()': SQL

@@ -9,6 +9,6 @@ action:
   params:
     - regex
     - '(\n+\s*)[a-z]\. ' # pattern
-    - '$11. ' # replace
+    - '${1}1. ' # replace
 tokens:
   - '(?<=\n\s*)([a-z]\.) '
