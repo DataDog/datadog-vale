@@ -17,7 +17,7 @@ swap:
   'e(?:\s|-)?[Cc]ommerce': ecommerce
   Event Stream: event stream
   (?:G|g)olden paths: Golden Paths
-  Internet: internet
+  'Internet(?! of Things\b| Protocol\b)': internet
   '(?:[Ii]-[Oo]|[Ii]/[Oo]|IO)': I/O
   '[Ii]/?(?:OPS|ops)': IOPS
   Mean Time [Tt]o Acknowledge: mean time to acknowledge
@@ -26,7 +26,7 @@ swap:
   Mean Time [Tt]o Resolve: mean time to resolve
   Mean Time [Tt]o Resolution: mean time to resolution
   Multistep API Test: multistep API test
-  'Once(?! (?:a|an|per|every|more|again|or)\b)': After
+  'Once(?![- ](?:per|every|more|again|or|daily|weekly|hourly|monthly)\b| an? (?:day|week|month|year|hour|minute|second)\b)': After
   once you: after you
   once the: after the
   Performance Schema: performance schema
@@ -38,25 +38,25 @@ swap:
   'Y-axis': y-axis
 
   # proper nouns
-  '(?:datadog|DataDog|dataDog)': Datadog
+  '(?<![-_./@:="])(?:datadog|DataDog|dataDog)(?![-_./@:"])': Datadog
   Datadog agent: Datadog Agent
   '[Dd]ev ?[Oo]ps': DevOps|DevSecOps
-  '[Dd]og[Ss]tats[Dd]': DogStatsD
-  '[Gg]it[Hh]ub': GitHub
+  '(?<![-_./@:="])[Dd]og[Ss]tats[Dd](?![-_./@:"])': DogStatsD
+  '(?<![-_./@:="])[Gg]it[Hh]ub(?![-_./@:"])': GitHub
   Google Cloud Platform: Google Cloud
   JIRA|jira: Jira
-  (?:kubernetes|[Kk]8[Ss]): Kubernetes
+  '(?<![-_./@:="])(?:kubernetes|[Kk]8[Ss])(?![-_./@:"])': Kubernetes
   '[Mm]ap ?[Rr]educe': MapReduce
   memcached: Memcached
   '[Nn]et ?[Ff]low': NetFlow
   'Network Performance Monitoring': Cloud Network Monitoring
   'NPM': CNM
-  nginx|Nginx: NGINX
-  '[Nn]ode.?[Jj][Ss]': Node.js
+  '(?<![-_./@:="])(?:nginx|Nginx)(?![-_./@:"])': NGINX
+  '(?<![-_./@:="])[Nn]ode.?[Jj][Ss](?![-_./@:"])': Node.js
   '[Oo]ps[Gg]enie': Opsgenie
   '[Pp]ager ?[Dd]uty': PagerDuty
   prometheus: Prometheus
-  (?:sql|Sql): SQL
+  '(?<![-_./@:="])(?:sql|Sql)(?![-_./@:"])': SQL
   '[Ss]tats[Dd]': StatsD
   Synthetics: Synthetic Monitoring
   Trace Search and Analytics: Tracing without Limits™

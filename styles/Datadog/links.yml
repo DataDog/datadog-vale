@@ -23,3 +23,9 @@ swap:
 # For the phrase 'this page' in Markdown and HTML links
   '\[this page\]\(.*?\)': 'this page'
   '<a\s*href\s*=\s*".*?".*?>\s*this page\s*</a>': 'this page'
+
+# For vague text in reference-style Markdown links, such as [here][1]
+  '\[here\]\[\d*\]': 'here'
+  '\[this\]\[\d*\]': 'this'
+  '\[page\]\[\d*\]': 'page'
+  '\[this page\]\[\d*\]': 'this page'
