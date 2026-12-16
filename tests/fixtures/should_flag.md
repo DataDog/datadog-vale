@@ -18,6 +18,8 @@ Once you install the Agent, restart it.
 
 Once the Agent restarts, open the dashboard.
 
+Once a monitor is created, it sends alerts.
+
 The process uses 50 percent of the memory.
 
 This setting ensures that traces arrive.
@@ -44,8 +46,16 @@ The tool runs on UNIX.
 
 Configure the Domain Name System for the cluster.
 
+Use Hypertext Transfer Protocol Secure for the connection.
+
+Check the Input/Output Operations Per Second for the disk.
+
 The team can realise the savings.
 
 **Lead-in.** The text that follows the lead-in.
 
 - **List lead-in.** The text that follows the lead-in.
+
+For more information, see the docs [here][1].
+
+[1]: https://docs.datadoghq.com

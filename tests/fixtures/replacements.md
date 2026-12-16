@@ -187,7 +187,6 @@
 - overprovisioned
 - pageview
 - pageviews
-- %
 - personally identifiable information
 - influence
 - postmortem

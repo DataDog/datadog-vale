@@ -8,6 +8,7 @@ Run from the tests folder:
     python3 generate_replacements.py
 """
 
+import re
 from pathlib import Path
 
 import yaml
@@ -29,8 +30,10 @@ def replacements(rule):
     for value in swap.values():
         # A value can list alternatives, as in "few|several|many".
         # An empty value means "remove the word", so there is nothing to test.
+        # A value with a group reference, such as "$1%", depends on the match,
+        # so the should_flag and should_not_flag fixtures cover it instead.
         for option in str(value).split("|"):
-            if option and option not in seen:
+            if option and not re.search(r"\$\{?\d", option) and option not in seen:
                 seen.append(option)
     return seen
 

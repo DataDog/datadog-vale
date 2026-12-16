@@ -6,6 +6,8 @@
 
 ## Set up SAML
 
+## Set up Amazon S3 storage
+
 Open the heatmap.
 
 Compare the heatmaps.
@@ -30,11 +32,15 @@ The check runs once per hour.
 
 Once a day, the check runs.
 
+Once daily, the check runs.
+
 The process uses 50% of the memory.
 
 The value is a percent of the total.
 
 This setting helps ensure that traces arrive.
+
+This setting helps to ensure that traces arrive.
 
 Make sure that the file exists.
 
@@ -52,11 +58,21 @@ The feature is in Preview.
 
 Install Node.js on the host.
 
+Run datadog-ci to upload the results.
+
+Clone the repository from github.com/DataDog/datadog-vale.
+
 Each Kubernetes node runs the Agent.
 
 The tool runs on Unix and Unix-like systems.
 
 Configure the Domain Name System (DNS) for the cluster.
+
+Use Hypertext Transfer Protocol Secure (HTTPS) for the connection.
+
+Configure SAML (Security Assertion Markup Language) for the organization.
+
+Check the Input/Output Operations Per Second (IOPS) for the disk.
 
 Train a machine learning model on a virtual machine.
 
