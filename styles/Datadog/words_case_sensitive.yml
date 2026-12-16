@@ -38,25 +38,25 @@ swap:
   'Y-axis': y-axis
 
   # proper nouns
-  '(?<![-_./@:="])(?:datadog|DataDog|dataDog)(?![-_./@:"])': Datadog
+  '(?<![-_./@:="])(?:datadog|DataDog|dataDog)(?![-_@"]|[./:]\w)': Datadog
   Datadog agent: Datadog Agent
   '[Dd]ev ?[Oo]ps': DevOps|DevSecOps
-  '(?<![-_./@:="])[Dd]og[Ss]tats[Dd](?![-_./@:"])': DogStatsD
-  '(?<![-_./@:="])[Gg]it[Hh]ub(?![-_./@:"])': GitHub
+  '(?<![-_./@:="])[Dd]og[Ss]tats[Dd](?![-_@"]|[./:]\w)': DogStatsD
+  '(?<![-_./@:="])[Gg]it[Hh]ub(?![-_@"]|[./:]\w)': GitHub
   Google Cloud Platform: Google Cloud
   JIRA|jira: Jira
-  '(?<![-_./@:="])(?:kubernetes|[Kk]8[Ss])(?![-_./@:"])': Kubernetes
+  '(?<![-_./@:="])(?:kubernetes|[Kk]8[Ss])(?![-_@"]|[./:]\w)': Kubernetes
   '[Mm]ap ?[Rr]educe': MapReduce
   memcached: Memcached
   '[Nn]et ?[Ff]low': NetFlow
   'Network Performance Monitoring': Cloud Network Monitoring
   'NPM': CNM
-  '(?<![-_./@:="])(?:nginx|Nginx)(?![-_./@:"])': NGINX
-  '(?<![-_./@:="])[Nn]ode.?[Jj][Ss](?![-_./@:"])': Node.js
+  '(?<![-_./@:="])(?:nginx|Nginx)(?![-_@"]|[./:]\w)': NGINX
+  '(?<![-_./@:="])[Nn]ode.?[Jj][Ss](?![-_@"]|[./:]\w)': Node.js
   '[Oo]ps[Gg]enie': Opsgenie
   '[Pp]ager ?[Dd]uty': PagerDuty
   prometheus: Prometheus
-  '(?<![-_./@:="])(?:sql|Sql)(?![-_./@:"])': SQL
+  '(?<![-_./@:="])(?:sql|Sql)(?![-_@"]|[./:]\w)': SQL
   '[Ss]tats[Dd]': StatsD
   Synthetics: Synthetic Monitoring
   Trace Search and Analytics: Tracing without Limits™
