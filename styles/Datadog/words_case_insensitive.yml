@@ -18,8 +18,7 @@ swap:
   'auto(?:\s|-)scaling': autoscaling
   'back(?:\s|-)end': backend
   'back(?:\s|-)ends': backends
-  baked(?:\s|-)in: ''
-  bear in mind: keep in mind
+  bear in mind: consider
   'best(?:\s|-)in(?:\s|-)class': leading|top|excellent
   cheat sheet: cheatsheet
   code base: codebase
@@ -29,7 +28,7 @@ swap:
   data are: data is
   data-?center: data center
   data-?centers: data centers
-  'Datadog (?:app|application)': Datadog|Datadog site
+  'Datadog (?:app|application)(?! keys?\b)': Datadog|Datadog site
   Datadog product: Datadog|Datadog service
   data(?:\s|-)point: datapoint
   data(?:\s|-)points: datapoints
@@ -41,17 +40,16 @@ swap:
   data-?stores: data stores
   default (?:dash|screen)board: out-of-the-box dashboard
   default (?:dash|screen)boards: out-of-the-box dashboards
-  delve: ''
   (?:disaggregate|disaggregated): filter|isolate
   'drill (?:down|into)': examine|investigate|analyze
   'drilling (?:down|into)': examining|investigating|analyzing
-  (?:easy|easily): ''
   e-mail: email
   e-mailing: emailing
   e-mails: emails
   'end(?:\s|-)point': endpoint
   'end(?:\s|-)points': endpoints
-  ensure(?:s)?: helps|helps ensure
+  ensures: helps ensure|helps
+  '(?<!helps? )(?<!helps? to )ensure': make sure|verify|help ensure
   flame-?graph: flame graph
   flame-?graphs: flame graphs
   figure out: determine
@@ -76,16 +74,12 @@ swap:
   hone in: home in
   hones in: homes in
   honing in: homing in
-  highly: ''
-  hit: click|select
+  'hit(?= (?:the )?(?:Enter|Return|Tab|Esc|Escape|Space|button|key)\b)': press|click|select
   in order to: to
-  in sync: in-sync
   indices: indexes
   indexation: indexing
   infrastructures: infrastructure
-  infrastructural: ''
   install command: installation command
-  just: ''
   keep in mind: consider
   key/value: key-value|key:value
   left up to: determined by
@@ -106,33 +100,27 @@ swap:
   multiline: multi-line
   multitier: multi-tier
   Note that: "**Note**:"
-  'obvious(?:ly)?': ''
   off(?:\s|-)line: offline
   off(?:\s|-)board: offboard
   on(?:\s|-)board: onboard
   on(?:\s|-)premise: on-premises|on-prem
   on the fly: real-time|in real time
-  once you: after you
-  once the: after the
   open-?source: open source
   over(?:\s|-)provision: overprovision
   over(?:\s|-)provisioned: overprovisioned
   page view: pageview
   page views: pageviews
-  percent: '%'
+  '(\d+(?:\.\d+)?) percent': '$1%'
   personal identifiable information: personally identifiable information
   play a hand: influence
-  please: ''
   post(?:\s|-)mortem: postmortem
   pre(?:\s|-)built: prebuilt
   pre(?:\s|-)connect: preconnect
-  quick|quickly: ''
   real-user monitoring: real user monitoring
   'run(?:\s|-)time': runtime
   refer to|visit: see|read|follow
   reenable: re-enable
   'screen(?:\s|-)board': screenboard
-  seamless|seamlessly: ''
   secondly: second
   service(?:\s|-)level(?:\s|-)agreement: service level agreement
   service(?:\s|-)level(?:\s|-)agreements: service level agreements
@@ -142,7 +130,6 @@ swap:
   service(?:\s|-)level(?:\s|-)objectives: service level objectives
   sign into: sign in to
   'state(?:\s|-)of(?:\s|-)the(?:\s|-)art': modern|current|advanced
-  simple|simply: ''
   single pane of glass: unified view|single view|single place|single page
   slice and dice: filter and group
   software catalog: Catalog
@@ -153,7 +140,6 @@ swap:
   'time(?:\s|-)series': timeseries
   time-?frame: time frame
   time-?frames: time frames
-  time-?series: timeseries
   top-?list: top list
   towards: toward
   tracing libraries: Datadog SDKs|SDKs
@@ -161,12 +147,10 @@ swap:
   'trade(?:\s|-)off': trade-off
   turn(?:\s|-)key: turnkey|ready to use
   under(?:\s|-)provision: underprovision
-  under the hood: ''
   use-?case: use case
   user-experience monitoring: user experience monitoring
   unlock: enable|provide|give access to
   utilize: use
-  very: ''
   via: with|through
   vibe-?code: vibe code
   vibe-?coded: vibe coded

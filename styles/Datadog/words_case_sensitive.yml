@@ -10,8 +10,6 @@ swap:
   # bad: good
   Availability Zone: availability zone
   Availability Zones: availability zones
-  boolean: Boolean
-  booleans: Booleans
   Browser Test: browser test
   Distributed Tracing: distributed tracing
   e-?book: eBook
@@ -19,12 +17,8 @@ swap:
   'e(?:\s|-)?[Cc]ommerce': ecommerce
   Event Stream: event stream
   (?:G|g)olden paths: Golden Paths
-  (?:Heat-?[Mm]ap): heat map
-  (?:Heat-?[Mm]aps): heat maps
-  (?:Host-?[Mm]ap): host map
-  (?:Host-?[Mm]aps): host maps
-  Internet: internet
-  '[Ii][-/]?[Oo]': I/O
+  'Internet(?! of Things\b| Protocol\b)': internet
+  '(?:[Ii]-[Oo]|[Ii]/[Oo]|IO)': I/O
   '[Ii]/?(?:OPS|ops)': IOPS
   Mean Time [Tt]o Acknowledge: mean time to acknowledge
   Mean Time [Tt]o Detect: mean time to detect
@@ -32,8 +26,11 @@ swap:
   Mean Time [Tt]o Resolve: mean time to resolve
   Mean Time [Tt]o Resolution: mean time to resolution
   Multistep API Test: multistep API test
-  Once: After
+  'Once(?![- ](?:per|every|more|again|or|daily|weekly|hourly|monthly)\b| an? (?:day|week|month|year|hour|minute|second)\b)': After
+  once you: after you
+  once the: after the
   Performance Schema: performance schema
+  '[Pp]ublic [Pp]review': Preview
   Security Signal: security signal
   Shared Responsibility Model: shared responsibility model
   Sys Schema: sys schema
@@ -41,28 +38,27 @@ swap:
   'Y-axis': y-axis
 
   # proper nouns
-  App Analytics: Tracing without Limits™
-  '[Dd]ata[Dd]og': Datadog
+  '(?<![-_./@:="])(?:datadog|DataDog|dataDog)(?![-_@"]|[./:]\w)': Datadog
   Datadog agent: Datadog Agent
   '[Dd]ev ?[Oo]ps': DevOps|DevSecOps
-  '[Dd]og[Ss]tats[Dd]': DogStatsD
-  '[Gg]it[Hh]ub': GitHub
+  '(?<![-_./@:="])[Dd]og[Ss]tats[Dd](?![-_@"]|[./:]\w)': DogStatsD
+  '(?<![-_./@:="])[Gg]it[Hh]ub(?![-_@"]|[./:]\w)': GitHub
   Google Cloud Platform: Google Cloud
   JIRA|jira: Jira
-  (?:kubernetes|[Kk]8[Ss]): Kubernetes
+  '(?<![-_./@:="])(?:kubernetes|[Kk]8[Ss])(?![-_@"]|[./:]\w)': Kubernetes
   '[Mm]ap ?[Rr]educe': MapReduce
   memcached: Memcached
   '[Nn]et ?[Ff]low': NetFlow
   'Network Performance Monitoring': Cloud Network Monitoring
   'NPM': CNM
-  nginx|Nginx: NGINX
-  '[Nn]ode.?[Jj][Ss]|Node': Node.js
+  '(?<![-_./@:="])(?:nginx|Nginx)(?![-_@"]|[./:]\w)': NGINX
+  '(?<![-_./@:="])[Nn]ode.?[Jj][Ss](?![-_@"]|[./:]\w)': Node.js
   '[Oo]ps[Gg]enie': Opsgenie
   '[Pp]ager ?[Dd]uty': PagerDuty
   prometheus: Prometheus
-  (?:sql|Sql): SQL
+  '(?<![-_./@:="])(?:sql|Sql)(?![-_@"]|[./:]\w)': SQL
   '[Ss]tats[Dd]': StatsD
   Synthetics: Synthetic Monitoring
   Trace Search and Analytics: Tracing without Limits™
-  (?:unix|Unix): UNIX
+  (?:unix|UNIX): Unix
   '\\*NIX': Unix-like

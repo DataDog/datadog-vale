@@ -1,0 +1,10 @@
+# This file is used to lint bold lead-ins that end in a period instead of a colon.
+extends: existence
+message: "Follow a bold lead-in with a colon outside the bold text, as in '**Lead-in**: text', instead of '%s'."
+link: "https://github.com/DataDog/documentation/blob/master/CONTRIBUTING.md"
+level: warning
+scope: raw
+nonword: true
+tokens:
+  # A bold phrase that starts a line or list item, ends in a period, and is followed by text
+  - '(?<=(?:^|\n)[ \t]*(?:[-*+]|\d+\.)?[ \t]*)\*\*[^*\n]{2,60}\.\*\*(?= \S)'

@@ -10,3 +10,5 @@ tokens:
   - will
   - won't
   - "[a-zA-Z]*'ll"
+  - coming soon
+  - in a future release

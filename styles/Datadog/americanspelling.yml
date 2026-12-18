@@ -1,7 +1,7 @@
 # This file is used to lint American spelling instead of British spelling.
 extends: existence
 message: "In general, use American spelling instead of '%s'."
-link: 'https://github.com/DataDog/documentation/blob/master/CONTRIBUTING.md'
+link: 'https://github.com/DataDog/documentation/blob/master/CONTRIBUTING.md#language'
 ignorecase: true
 level: warning
 tokens:
@@ -54,6 +54,10 @@ exceptions:
   - (?:S|s)urprise
   - (?:T|t)elevise
   - (?:W|w)ise
+  - \w+wise
+  - (?:R|r)aise
+  - (?:B|b)itrise
+  - Boise
 
 # *our* words
   - (?:d|D)etours?
